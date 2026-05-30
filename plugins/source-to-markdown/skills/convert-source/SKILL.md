@@ -24,8 +24,8 @@ markitdown *extracts existing* text and structure from document files. Speech-to
 
 1. **Identify the source type** from extension/content. If it is out of scope (audio/video/YouTube/Telegram/URL/scan), do not markitdown-convert it — give the right-tool recipe from `references/other-sources.md`. Stop.
 
-2. **Check markitdown is available** in the project venv:
-   - Run: `./.venv/bin/markitdown --version`
+2. **Check markitdown is available** in the shared venv:
+   - Run: `~/.cache/source-to-markdown/venv/bin/markitdown --version`
    - If it fails (no venv / not installed), read `references/setup.md` and follow it. Do NOT install silently — show the commands and confirm before changing the environment.
 
 3. **Read format notes if needed:**
@@ -34,7 +34,7 @@ markitdown *extracts existing* text and structure from document files. Speech-to
    - HTML / CSV / JSON / XML → no notes needed; convert directly.
 
 4. **Convert:**
-   - Run: `./.venv/bin/markitdown "<path-to-file>"`
+   - Run: `~/.cache/source-to-markdown/venv/bin/markitdown "<path-to-file>"`
    - markitdown prints Markdown to stdout.
 
 5. **Place the result:**
@@ -54,5 +54,5 @@ markitdown *extracts existing* text and structure from document files. Speech-to
 ## Avoid
 
 - Summarizing, analyzing, or reformatting the converted content (conversion only).
-- Installing into the system Python — always the local `./.venv`.
+- Installing into the system Python — always the shared `~/.cache/source-to-markdown/venv`.
 - Silent overwrite of an existing `.md`.
