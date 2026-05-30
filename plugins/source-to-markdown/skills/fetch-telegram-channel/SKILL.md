@@ -17,10 +17,10 @@ Scrape a **public** Telegram channel via the `t.me/s/<channel>` web preview into
 The script needs `requests` in the project venv (`beautifulsoup4`/`markdownify` come with markitdown):
 
 ```bash
-./.venv/bin/pip install requests
+~/.cache/source-to-markdown/venv/bin/pip install requests
 ```
 
-If there is no `./.venv`, set it up first (see the convert-source skill's `references/setup.md`).
+If that venv does not exist yet, set it up first (see the convert-source skill's `references/setup.md`).
 
 ## Procedure
 
@@ -29,9 +29,11 @@ If there is no `./.venv`, set it up first (see the convert-source skill's `refer
    - First time on a channel, or "get everything": run default (`forward`) — on a fresh channel it pulls history down to `--max-requests` pages.
    - Already scraped and want only new posts: `--mode forward` again (stops at the newest already-saved post).
    - Want to keep going further back: `--mode backfill` (continues from the oldest saved post toward the channel start).
-3. **Run it:**
+3. **Run it.** `telegram_channel.py` sits in **this skill's own folder** — use its
+   absolute path (the directory this SKILL.md was loaded from); do NOT hardcode a
+   guessed project-relative path:
    ```bash
-   ./.venv/bin/python .claude/skills/fetch-telegram-channel/telegram_channel.py <channel> --out <dir>
+   ~/.cache/source-to-markdown/venv/bin/python "<this-skill-dir>/telegram_channel.py" <channel> --out <dir>
    ```
    Useful flags: `--max-requests N` (page cap per run, default 50; `0` = no cap), `--delay S` (seconds between pages, default 2.0), `--mode backfill`.
 4. **Report the JSON result** the script prints (`saved_this_run`, `requests_made`, cursors) and where files landed: `<dir>/<channel>/YYYY/MM/*.md` plus `_state.json`.
