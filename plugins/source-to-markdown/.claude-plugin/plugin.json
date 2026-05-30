@@ -1,0 +1,7 @@
+{
+  "name": "source-to-markdown",
+  "description": "Two skills: convert document sources (PDF, DOCX, PPTX, XLSX, HTML, CSV, JSON, XML) to clean Markdown via markitdown, and scrape a public Telegram channel into per-post Markdown.",
+  "version": "0.1.0",
+  "author": { "name": "Changerschool" },
+  "keywords": ["markdown", "markitdown", "pdf", "docx", "telegram", "conversion", "scraping"]
+}
