@@ -1,0 +1,11 @@
+{
+  "name": "changerschool",
+  "owner": { "name": "Changerschool" },
+  "plugins": [
+    {
+      "name": "source-to-markdown",
+      "source": "./plugins/source-to-markdown",
+      "description": "Convert documents to clean Markdown and scrape public Telegram channels."
+    }
+  ]
+}
