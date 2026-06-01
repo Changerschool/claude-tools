@@ -1,0 +1,7 @@
+{
+  "name": "edu-council",
+  "description": "Convene a council of education-thinker personas to brainstorm a question in parallel, or talk 1-on-1 with one of them.",
+  "version": "0.1.0",
+  "author": { "name": "Changerschool" },
+  "keywords": ["council", "personas", "education", "pedagogy", "brainstorm", "parallel"]
+}
