@@ -1,11 +1,17 @@
 {
   "name": "changerschool",
+  "description": "Плагины Claude Code от Changerschool: конвертация источников в Markdown и педсовет мыслителей образования.",
   "owner": { "name": "Changerschool" },
   "plugins": [
     {
       "name": "source-to-markdown",
       "source": "./plugins/source-to-markdown",
       "description": "Convert documents to clean Markdown and scrape public Telegram channels."
+    },
+    {
+      "name": "edu-council",
+      "source": "./plugins/edu-council",
+      "description": "Собрать педсовет из 10 мыслителей образования или обсудить идею 1-на-1."
     }
   ]
 }
